@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Desi Food Gallery | Delish Recipes</title>
+  <link rel="stylesheet" href="recipe.css">
+   <title>Fast Food Gallery | Delish Recipes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+
+
+    /* NAVBAR */
+    .navbar {
+      background-color: #a91e48;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+    }
+
+    .navbar .logo pre {
+      font-size: 24px;
+      margin: 0;
+    }
+
+    .navbar nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    .navbar nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Page header */
+    header h1 {
+      margin-top: 20px;
+      color: #a91e48;
+    }
+
+    header p {
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 20px 30px;
+    }
+
+    .food-card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: left;
+      transition: transform 0.2s ease;
+    }
+
+    .food-card:hover {
+      transform: scale(1.03);
+    }
+
+    .food-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .food-card h3 {
+      text-align: center;
+      margin: 10px 0;
+      color: #333;
+    }
+    /* Rating stars */
+.rating {
+  display: flex;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.rating input {
+  display: none;
+}
+
+.rating label {
+  font-size: 22px;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+  color: gold;
+}
+
+
+    /* Ingredients box */
+    .ingredients {
+      font-size: 13px;
+      color: #555;
+      max-height: 150px;
+      overflow-y: auto;
+      padding: 5px;
+      border-top: 1px solid #ddd;
+      margin-top: 10px;
+    }
+
+    .ingredients h4 {
+      margin: 5px 0 3px;
+      color: #a91e48;
+      font-size: 14px;
+    }
+
+    .ingredients ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      padding: 10px;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><pre>DELISH<span> RECIPES</span></pre></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="desi.html">Desi Recipes</a>
+    <a href="fast.html">Fast Foods</a>
+    <a href="deserts.html">Deserts</a>
+    <a href="healthy.html">Healthy Recipes</a>
+    <a href="log in.html" class="btn secondary">Log in</a>
+  </nav>
+</header>
+
+<header>
+  <h1>🍛 Desi Food Gallery</h1>
+  <p>Traditional Pakistani & Indian Dishes</p>
+</header>
+
+<section class="gallery">
+
+<!-- Chicken Biryani -->
+<div class="food-card">
+  <img src="https://tse1.mm.bing.net/th/id/OIP.04ppW6rWPzEqEoKZyjUxfAHaHa" alt="Chicken Biryani">
+  <div class="rating">
+  <input type="radio" name="rating1" id="r1-5"><label for="r1-5">★</label>
+  <input type="radio" name="rating1" id="r1-4"><label for="r1-4">★</label>
+  <input type="radio" name="rating1" id="r1-3"><label for="r1-3">★</label>
+  <input type="radio" name="rating1" id="r1-2"><label for="r1-2">★</label>
+  <input type="radio" name="rating1" id="r1-1"><label for="r1-1">★</label>
+</div>
+
+  <h3>Chicken Biryani</h3>
+  <div class="ingredients">
+    <h4>Rice</h4>
+    <ul>
+      <li>Basmati rice</li>
+      <li>Salt</li>
+      <li>Bay leaf</li>
+      <li>Cardamom & cloves</li>
+    </ul>
+    <h4>Chicken</h4>
+    <ul>
+      <li>Chicken</li>
+      <li>Onions</li>
+      <li>Tomatoes</li>
+      <li>Yogurt</li>
+      <li>Ginger garlic</li>
+    </ul>
+    <h4>Spices</h4>
+    <ul>
+      <li>Biryani masala</li>
+      <li>Red chili</li>
+      <li>Turmeric</li>
+      <li>Garam masala</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Chicken Karahi -->
+<div class="food-card">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.9AtNPXHCWTD2GJHao3i-SgHaJQ" alt="Chicken Karahi">
+  <div class="rating">
+  <input type="radio" name="rating1" id="r1-5"><label for="r1-5">★</label>
+  <input type="radio" name="rating1" id="r1-4"><label for="r1-4">★</label>
+  <input type="radio" name="rating1" id="r1-3"><label for="r1-3">★</label>
+  <input type="radio" name="rating1" id="r1-2"><label for="r1-2">★</label>
+  <input type="radio" name="rating1" id="r1-1"><label for="r1-1">★</label>
+</div>
+
+  <h3>Chicken Karahi</h3>
+  <div class="ingredients">
+    <h4>Main Ingredients</h4>
+    <ul>
+      <li>Chicken – 1 kg</li>
+      <li>Tomatoes – 4 (chopped)</li>
+      <li>Onion – 1 (optional)</li>
+      <li>Green chilies – 4–5</li>
+      <li>Ginger-garlic paste – 2 tbsp</li>
+      <li>Cooking oil – ½ cup</li>
+    </ul>
+    <h4>Spices</h4>
+    <ul>
+      <li>Red chili powder – 1½ tsp</li>
+      <li>Crushed red chilies – 1 tsp</li>
+      <li>Coriander powder – 1 tsp</li>
+      <li>Black pepper – ½ tsp</li>
+      <li>Garam masala – ½ tsp</li>
+      <li>Salt – to taste</li>
+    </ul>
+    <h4>Garnish</h4>
+    <ul>
+      <li>Fresh coriander</li>
+      <li>Julienned ginger</li>
+      <li>Lemon wedges</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Daal Chawal -->
+<div class="food-card">
+  <img src="https://img4.nbstatic.in/tr:w-500/611a5de640e9df000b81090b.jpg" alt="Daal Chawal">
+  <div class="rating">
+  <input type="radio" name="rating1" id="r1-5"><label for="r1-5">★</label>
+  <input type="radio" name="rating1" id="r1-4"><label for="r1-4">★</label>
+  <input type="radio" name="rating1" id="r1-3"><label for="r1-3">★</label>
+  <input type="radio" name="rating1" id="r1-2"><label for="r1-2">★</label>
+  <input type="radio" name="rating1" id="r1-1"><label for="r1-1">★</label>
+</div>
+
+  <h3>Daal Chawal</h3>
+  <div class="ingredients">
+    <h4>Daal</h4>
+    <ul>
+      <li>Masoor / Moong daal – 1 cup</li>
+      <li>Water – 4 cups</li>
+      <li>Onion – 1 (chopped)</li>
+      <li>Ginger-garlic paste – 1 tsp</li>
+      <li>Cooking oil – 3 tbsp</li>
+    </ul>
+    <h4>Spices</h4>
+    <ul>
+      <li>Turmeric – ½ tsp</li>
+      <li>Red chili powder – 1 tsp</li>
+      <li>Cumin seeds – ½ tsp</li>
+      <li>Salt – to taste</li>
+    </ul>
+    <h4>Rice</h4>
+    <ul>
+      <li>Basmati rice – 1 cup</li>
+      <li>Water – 2 cups</li>
+      <li>Salt – ½ tsp</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Nihari -->
+<div class="food-card">
+  <img src="https://tse4.mm.bing.net/th/id/OIP.nqgzyYQ9ODWEaxBHS2A2lAHaHa" alt="Nihari">
+  <div class="rating">
+  <input type="radio" name="rating1" id="r1-5"><label for="r1-5">★</label>
+  <input type="radio" name="rating1" id="r1-4"><label for="r1-4">★</label>
+  <input type="radio" name="rating1" id="r1-3"><label for="r1-3">★</label>
+  <input type="radio" name="rating1" id="r1-2"><label for="r1-2">★</label>
+  <input type="radio" name="rating1" id="r1-1"><label for="r1-1">★</label>
+</div>
+
+  <h3>Nihari</h3>
+  <div class="ingredients">
+    <h4>Main Ingredients</h4>
+    <ul>
+      <li>Beef or mutton – 1 kg</li>
+      <li>Onions – 2 (sliced)</li>
+      <li>Ginger-garlic paste – 2 tbsp</li>
+      <li>Oil or ghee – ½ cup</li>
+      <li>Water or stock – 6–7 cups</li>
+    </ul>
+    <h4>Spices</h4>
+    <ul>
+      <li>Nihari masala – 2–3 tbsp</li>
+      <li>Red chili powder – 1 tsp</li>
+      <li>Turmeric – ½ tsp</li>
+      <li>Salt – to taste</li>
+      <li>Wheat flour (atta) – 2 tbsp</li>
+    </ul>
+    <h4>Garnish</h4>
+    <ul>
+      <li>Fresh ginger</li>
+      <li>Green chilies</li>
+      <li>Fresh coriander</li>
+      <li>Lemon wedges</li>
+    </ul>
+  </div>
+</div>
+
+</section>
+
+<footer>
+  <p>© 2025 Delish Recipes</p>
+</footer>
+
+</body>
+</html>
+
+
